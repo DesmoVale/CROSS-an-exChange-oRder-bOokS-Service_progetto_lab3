@@ -175,12 +175,3 @@ make run-client   # Run client from JAR
 ### Client Configuration (`clientconfig.properties`)
 - `host` — Server hostname
 - `tcpPort` — Server TCP port
-
----
-
-## 👤 Author
-
-**Leone Valerio**  
-Department of Computer Science, University of Pisa  
-Student ID: 656932  
-Laboratory III Course Project
